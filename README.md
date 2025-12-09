@@ -17,8 +17,4 @@ Main focus right now: Python
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 ![Windows](https://img.shields.io/badge/Windows-0078D6?style=flat-square&logo=windows&logoColor=white)
 
-### GitHub-stats
-
-![Stats](https://github-readme-stats.vercel.app/api?username=emil&show_icons=true&theme=gruvbox&hide_border=true&bg_color=282828&title_color=fabd2f&text_color=ebdbb2&icon_color=fabd2f)
-
 University of Stavanger • 2025–2028 (expected)
