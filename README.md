@@ -8,12 +8,12 @@ I build games and web apps under the name **Nyxel**.
 | Project | What it is | Link |
 |---|---|---|
 | **GameNight** | Party games for Discord voice channels: Hint Clash, Rent Rush, Bomb!, Snowball Fight and Street Racer 3D. A 3D lobby town where you walk into doors to start a game is in progress. | [play](https://gamenight.nyxelstudio.workers.dev) |
-| **Settle** | 3D room planner in the browser | [settl.lol](https://settl.lol) |
+| **Settle** | 3D room planner in the browser | [settl.lol](https://settl.lol) · [code](https://github.com/EmilKvitvar/romplanlegger) |
 | **Oboeru** | Japanese vocabulary with spaced repetition and an Android home-screen widget | – |
-| **CWL Planner** | Roster planner for Clash of Clans Clan War League | – |
-| **World Cup 2026 predictions** | Prediction game with a live leaderboard | – |
+| **CWL Planner** | Roster planner for Clash of Clans Clan War League | [code](https://github.com/EmilKvitvar/cwl-planner) |
+| **World Cup 2026 predictions** | Prediction game with a live leaderboard | [code](https://github.com/EmilKvitvar/Gamba) |
 
-*Source code for these projects is private. © Nyxel, all rights reserved.*
+*GameNight and Oboeru are closed source. © Nyxel, all rights reserved.*
 
 ### Tools
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
