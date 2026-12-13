@@ -1,20 +1,24 @@
 # Emil
 
-BSc Data Technology – University of Stavanger  
-Starting 2ⁿᵈ semester, January 2026
+BSc Data Technology – University of Stavanger (2025–2028)  
+I build games and web apps under the name **Nyxel**.
 
-Currently learning programming from the ground up.  
-Main focus right now: Python
+### Projects
 
-### Current work
-- Core and intermediate Python
-- Course assignments and small personal projects
+| Project | What it is | Link |
+|---|---|---|
+| **GameNight** | Party games for Discord voice channels: Hint Clash, Rent Rush, Bomb!, Snowball Fight and Street Racer 3D. A 3D lobby town where you walk into doors to start a game is in progress. | [play](https://gamenight.nyxelstudio.workers.dev) |
+| **Settle** | 3D room planner in the browser | [settl.lol](https://settl.lol) |
+| **Oboeru** | Japanese vocabulary with spaced repetition and an Android home-screen widget | – |
+| **CWL Planner** | Roster planner for Clash of Clans Clan War League | – |
+| **World Cup 2026 predictions** | Prediction game with a live leaderboard | – |
+
+*Source code for these projects is private. © Nyxel, all rights reserved.*
 
 ### Tools
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=three.js&logoColor=white)
+![Cloudflare Workers](https://img.shields.io/badge/Cloudflare%20Workers-F38020?style=flat-square&logo=cloudflare&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white)
+![Expo](https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Windows](https://img.shields.io/badge/Windows-0078D6?style=flat-square&logo=windows&logoColor=white)
-
-University of Stavanger • 2025–2028 (expected)
